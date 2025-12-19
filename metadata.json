@@ -1,0 +1,5 @@
+{
+  "name": "BankFinder - IFSC & MICR Search",
+  "description": "A fast and accurate tool to find Bank IFSC and MICR codes, specialized for operational efficiency.",
+  "requestFramePermissions": []
+}
